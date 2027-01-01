@@ -1,0 +1,24 @@
+=== EXECUCAO COM 1 THREADS ===
+Media: 18998.2 | DP: 10103.6 | Min: 1500 | Max: 36496.5
+Tempo total: 0.81 segundos
+=== EXECUCAO COM 2 THREADS ===
+Media: 18998.2 | DP: 10103.6 | Min: 1500 | Max: 36496.5
+Tempo total: 0.68 segundos
+=== EXECUCAO COM 3 THREADS ===
+Media: 18998.2 | DP: 10103.6 | Min: 1500 | Max: 36496.5
+Tempo total: 0.56 segundos
+=== EXECUCAO COM 4 THREADS ===
+Media: 18998.2 | DP: 10103.6 | Min: 1500 | Max: 36496.5
+Tempo total: 0.59 segundos
+=== EXECUCAO COM 5 THREADS ===
+Media: 18998.2 | DP: 10103.6 | Min: 1500 | Max: 36496.5
+Tempo total: 0.60 segundos
+=== EXECUCAO COM 6 THREADS ===
+Media: 18998.2 | DP: 10103.6 | Min: 1500 | Max: 36496.5
+Tempo total: 0.47 segundos
+=== EXECUCAO COM 7 THREADS ===
+Media: 18998.2 | DP: 10103.6 | Min: 1500 | Max: 36496.5
+Tempo total: 0.53 segundos
+=== EXECUCAO COM 8 THREADS ===
+Media: 18998.2 | DP: 10103.6 | Min: 1500 | Max: 36496.5
+Tempo total: 0.58 segundos

@@ -1,0 +1,16 @@
+=== DYNAMIC: 1 THREADS ===
+Primos: 78498 | Tempo: 338.295 ms
+=== DYNAMIC: 2 THREADS ===
+Primos: 78498 | Tempo: 229.114 ms
+=== DYNAMIC: 3 THREADS ===
+Primos: 78498 | Tempo: 102.862 ms
+=== DYNAMIC: 4 THREADS ===
+Primos: 78498 | Tempo: 95.1948 ms
+=== DYNAMIC: 5 THREADS ===
+Primos: 78498 | Tempo: 89.9922 ms
+=== DYNAMIC: 6 THREADS ===
+Primos: 78498 | Tempo: 81.7487 ms
+=== DYNAMIC: 7 THREADS ===
+Primos: 78498 | Tempo: 72.1447 ms
+=== DYNAMIC: 8 THREADS ===
+Primos: 78498 | Tempo: 63.8259 ms

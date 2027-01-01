@@ -1,0 +1,16 @@
+=== EXECUCAO COM 1 THREADS ===
+Tempo filtragem: 23.0829 ms
+=== EXECUCAO COM 2 THREADS ===
+Tempo filtragem: 23.9808 ms
+=== EXECUCAO COM 3 THREADS ===
+Tempo filtragem: 14.2004 ms
+=== EXECUCAO COM 4 THREADS ===
+Tempo filtragem: 12.0757 ms
+=== EXECUCAO COM 5 THREADS ===
+Tempo filtragem: 12.1789 ms
+=== EXECUCAO COM 6 THREADS ===
+Tempo filtragem: 10.0153 ms
+=== EXECUCAO COM 7 THREADS ===
+Tempo filtragem: 9.23649 ms
+=== EXECUCAO COM 8 THREADS ===
+Tempo filtragem: 8.03225 ms

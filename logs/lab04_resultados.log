@@ -1,0 +1,24 @@
+=== EXECUCAO COM 1 THREADS ===
+Contagem no bin 0: 117188
+Tempo total: 0.45 segundos
+=== EXECUCAO COM 2 THREADS ===
+Contagem no bin 0: 117188
+Tempo total: 0.23 segundos
+=== EXECUCAO COM 3 THREADS ===
+Contagem no bin 0: 117188
+Tempo total: 0.24 segundos
+=== EXECUCAO COM 4 THREADS ===
+Contagem no bin 0: 117188
+Tempo total: 0.23 segundos
+=== EXECUCAO COM 5 THREADS ===
+Contagem no bin 0: 117188
+Tempo total: 0.20 segundos
+=== EXECUCAO COM 6 THREADS ===
+Contagem no bin 0: 117188
+Tempo total: 0.22 segundos
+=== EXECUCAO COM 7 THREADS ===
+Contagem no bin 0: 117188
+Tempo total: 0.23 segundos
+=== EXECUCAO COM 8 THREADS ===
+Contagem no bin 0: 117188
+Tempo total: 0.23 segundos

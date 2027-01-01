@@ -1,0 +1,16 @@
+=== STATIC: 1 THREADS ===
+Primos: 78498 | Tempo: 340.523 ms
+=== STATIC: 2 THREADS ===
+Primos: 78498 | Tempo: 259.233 ms
+=== STATIC: 3 THREADS ===
+Primos: 78498 | Tempo: 181.867 ms
+=== STATIC: 4 THREADS ===
+Primos: 78498 | Tempo: 191.848 ms
+=== STATIC: 5 THREADS ===
+Primos: 78498 | Tempo: 157.455 ms
+=== STATIC: 6 THREADS ===
+Primos: 78498 | Tempo: 157.537 ms
+=== STATIC: 7 THREADS ===
+Primos: 78498 | Tempo: 108.931 ms
+=== STATIC: 8 THREADS ===
+Primos: 78498 | Tempo: 131.233 ms
