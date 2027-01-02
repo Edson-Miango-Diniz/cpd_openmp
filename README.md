@@ -102,3 +102,12 @@ Os resultados das execuções foram registados em ficheiros `.log`, armazenados 
 - Linux
 - Git
 - GitHub
+
+## Ambiente de execução
+
+Os exercícios foram desenvolvidos e testados no seguinte ambiente:
+
+- Sistema operativo: Ubuntu 22.04.5 LTS.
+- Compilador: G++ 11.4.0.
+- Versão OpenMP: 4.5.
+- Arquitectura: Linux x86-64.
